@@ -157,7 +157,23 @@ Jaydip Barvaliya
 
 
 
-https://www.flysas.com/en/managemybooking/itinerary?bookingreference=AKI9BM&names=Satashia
+Please find the steps for EA2.2.0 upgrade for DGVLM. Please don't forward to other teams.
+
+EA 2.2.0 has been published to Nexus under new artifact id td-espea-encryption-all
+
+XML
+<dependency>
+ <groupId>com.td.espea</groupId>
+ <artifactId>td-espea-encryption-all</artifactId>
+ <version>2.2.0</version>
+</dependency>
+
+If you are on EA 2.1.x, simply update the artifact id and version
+
+If you are on an older version of EA, see the following instructions and replace the dependency with above
+https://collaborate.td.com/spaces/ESP/pages/3379338043/ESPEA+-+Encryption+Accelerator+Client+Guide+
+
+The URL is cut off at the edge of the photo after "Guide+", so it may continue beyond that point.
 
 
 
